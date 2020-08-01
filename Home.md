@@ -4,9 +4,12 @@ Under construction, diagrams to follow
 Python Flask Application Builder (fab) creates "basic" applications for database crud operations quickly, with minimal coding.  Such "basic" applications can be an important element in database-oriented systems, and complement "advanced" hand-coded applications.
 
 This page is a Quick Start.  In about an hour, you can install Python and FAB, and
-* Create Hello World: create the "Hello World" app (generate web app for admin data - users, roles, etc)
-* Use an Existing Database: create an app on your own database (here, Northwind - customers, orders, items, etc)
-* Explore Examples
+* **Create Hello World:** create the "Hello World" app (generate web app for admin data - users, roles, etc)
+* **Use an Existing Database:** create an app on your own database (here, Northwind - customers, orders, items, etc)
+* **Explore Examples**
+
+
+***
 
 ## Install Pre-reqs
 To get started, you will need:
@@ -68,6 +71,9 @@ Now you can run:
 (venv)$ flask run
 ```
 
+
+***
+
 ## Use an Existing Database
 Now let's see how to use FAB on an existing database.  Let's use a sqlite version of northwind to create northwind-SQLite3:
 
@@ -126,6 +132,9 @@ Once you have prepared your examples environment, you can run each app like this
 
 (venv)$ flask run
 ```
+
+
+***
 
 ## Debugging
 Python works with a number of debuggers, such as PyCharm.  You can use these to debug your own code, or to explore the internal operation of FAB.
