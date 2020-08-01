@@ -18,7 +18,7 @@ To get started, you will need:
 Python3
 * On Windows: just run the [installer](https://www.python.org/downloads/windows/)
    * On Mac / Unix: install with [brew](https://brew.sh) as described [here](https://opensource.com/article/19/5/python-3-default-mac#what-to-do)
-      * On Mac, you may see xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun
+      * On Mac, you may see `xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun`
          * Solution: properly install xcode (details here)
       * On Mac, brew may encounter permissions issues (e.g, `Permission denied @ dir_s_mkdir')
          * Though extreme cautions apply, consider [this approach](https://gist.github.com/irazasyed/7732946)
