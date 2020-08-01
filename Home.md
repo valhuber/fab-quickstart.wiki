@@ -21,7 +21,7 @@ This page is a Quick Start.  In about an hour, you can install Python and FAB, a
 To get started, you will need:
 Python3
 * On Windows: just run the [installer](https://www.python.org/downloads/windows/)
-   * On Mac / Unix: install with [brew](https://brew.sh) as described [here](https://opensource.com/article/19/5/python-3-default-mac#what-to-do}
+   * On Mac / Unix: install with [brew](https://brew.sh) as described [here](https://opensource.com/article/19/5/python-3-default-mac#what-to-do)
    * On Mac, you may see xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun
       * Solution: properly install xcode (details here)
 * SQLLite - pre-installed on mac, or, download the precompiled binary zip from [here](https://www.sqlite.org/download.html)
