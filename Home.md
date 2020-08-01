@@ -35,11 +35,13 @@ pip install flask-app-builder
 flask fab create-app
 ```
 1. pip freeze > requirements.txt -- lists venv dependencies, for rebuild
+```
 You will then be prompted for the project name and your db engine type.  With the default engine and a project named my_fab_app, that should create a project structured like this:
 
-1. - Configure Default Project
+### 3 - Configure Default Project
 In most cases, you'd edit the file above to designate your database location, etc.  But for our first project, we just accept the defaults.
-4 - Create Admin
+
+### 4 - Create Admin
 The fab system can create tables in your database for authenticating and authorizing users (tables such as ab_user, ab_user_role, etc).  You create these as follows:
 ```
 (venv)$ cd my_fab_app
@@ -59,7 +61,7 @@ sqlite3 app.db
 > select * from ab_user;
 ```
 
-5 - Run Default App with Admin
+### 5 - Run Default App with Admin
 Now you can run:
 ```
 (venv)$ flask run
