@@ -78,3 +78,71 @@ Creata a new FAB project: follow  steps 1 and 2 above, using folder fab_nw and a
 1. Update your config.py file to denote this database name
 1. Follow step 4 above to Create Admin, and step 5 to Run Default App with Admin
 
+### Create Models
+Now we want to show some of our northwind data, e.g., Customers.
+First, you must provide model classes for SQLAlchemy.  That's a bit of work (a few dozen classes), but we can automate this with sqlacodegen, like this:
+```
+pip install sqlacodegen
+sqlacodegen sqlite:///nw.db
+```
+Copy the console output into your models.py module, as shown below:
+
+### Define Views
+Finally, we need to define some pages.  To do that, update the views.py module to create pages as desired (see lines 7-18):
+
+Diagram TBD
+
+And now we can flask run again to see our app:
+
+## Explore Samples
+FAB contains a number of samples you can explore.  Set it up like this:
+```
+mkdir fab
+cd fab
+git clone https://github.com/dpgaspar/Flask-AppBuilder.git
+```
+Prepare your examples environment:
+```
+cd fab/Flask-AppBuilder/examples
+
+# required only for the first example
+virtualenv venv
+source venv/bin/activate
+(venv)$ pip install flask-appbuilder
+```
+Ensure that venv is under the examples folder.
+Once you have prepared your examples environment, you can run each app like this (here using composite_keys as an example):
+```
+(venv)$ cd composite_keys
+(venv)$ export FLASK_APP=app
+(venv)$ flask fab create-admin
+
+# if exists, populate test data
+# in some cases, correct import errors (use app, not .app)
+(venv)$ python testdata.py
+
+(venv)$ flask run
+```
+
+## Debugging
+Python works with a number of debuggers, such as PyCharm.  You can use these to debug your own code, or to explore the internal operation of FAB.
+
+### PyCharm
+For example, you can install the community version of PyCharm, and then use Run > Edit Configurations... to set up a flask environment as shown below (courtesy Miguel Grinberg), as sown below.  This enables you to run or debug a flask application (here, composite_keys):
+
+### VSCode
+You can also use VSCode.   Install it, and Customize > Tools and lanaguages > Python:
+
+Next, create a workspace, and add your project (e.g., nw).  VSCode will ask to activate your venv, say yes.
+To run your fab app, open a terminal window:
+
+You can debug your own code.  Create a debug launch configuration, and select python / currently active file:
+
+You can now run the currently selected file in the debugger:
+
+#### VSCode - Possible Issues
+You may also observe module not found bugs, like this:
+
+Per this, you can fix it by setting python.analysis.disabled to inherit-non-class as follows:
+
+You may also see import errors such as ImportError: No module named xxx.  Check your launch configuration for "env": {"PYTHONPATH": "${workspaceRoot}"}:
