@@ -31,7 +31,7 @@ virtualenv venv
 # windows .env\Scripts\activate
 source venv/bin/activate
 ```
-Note: You can deactivate this venv, but you must reactivate using the last command above whenever you wish to work on the project again.
+Note: You can `deactivate` this venv, but you must reactivate using the last command above whenever you wish to work on the project again.
 
 ### 2 - Create Default Project
 ```
