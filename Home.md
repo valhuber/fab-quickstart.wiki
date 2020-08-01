@@ -4,10 +4,6 @@ Under construction, diagrams to follow
 
 Python Flask Application Builder (fab) creates "basic" applications for database crud operations quickly, with minimal coding.  Such "basic" applications can be an important element in database-oriented systems, and complement "advanced" hand-coded applications.  Pages can look like [this](https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6):
 
-<img src="https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6"
-     alt="Sample Page"
-     style="float: right; margin-right: 10px; width:50" />
-
 This page is a Quick Start.  In about an hour, you can install Python and FAB, and
 * **Create Hello World:** create the "Hello World" app (generate web app for admin data - users, roles, etc)
 * **Use an Existing Database:** create an app on your own database (here, Northwind - customers, orders, items, etc)
