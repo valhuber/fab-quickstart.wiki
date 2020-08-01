@@ -29,12 +29,11 @@ source venv/bin/activate
 Note: You can deactivate this venv, but you must reactivate using the last command above whenever you wish to work on the project again.
 
 ### 2 - Create Default Project
-1.  install fab (and dependencies), and create a default empty fab app
 ```
+# install fab (and dependencies), and create a default empty fab app
 pip install flask-app-builder
 flask fab create-app
-```
-1. pip freeze > requirements.txt -- lists venv dependencies, for rebuild
+# pip freeze > requirements.txt -- lists venv dependencies, for rebuild
 ```
 You will then be prompted for the project name and your db engine type.  With the default engine and a project named my_fab_app, that should create a project structured like this:
 
