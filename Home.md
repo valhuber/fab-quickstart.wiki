@@ -2,7 +2,7 @@
 Under construction, diagrams to follow
 
 
-Python Flask Application Builder (fab) creates "basic" applications for database crud operations quickly, with minimal coding.  Such "basic" applications can be an important element in database-oriented systems, and complement "advanced" hand-coded applications.  Pages can look like this:
+Python Flask Application Builder (fab) creates "basic" applications for database crud operations quickly, with minimal coding.  Such "basic" applications can be an important element in database-oriented systems, and complement "advanced" hand-coded applications.  Pages can look like (this)[https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6):
 
 <img src="https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6"
      alt="Sample Page"
@@ -25,7 +25,7 @@ Python3
       * On Mac, you may see xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun
          * Solution: properly install xcode (details here)
       * On Mac, brew may encounter permissions issues (e.g, `Permission denied @ dir_s_mkdir')
-         * Though extreme cautions apply, consider (this approach)[https://gist.github.com/irazasyed/7732946)
+         * Though extreme cautions apply, consider [this approach](https://gist.github.com/irazasyed/7732946)
 * SQLLite - pre-installed on mac, or, download the precompiled binary zip from [here](https://www.sqlite.org/download.html)
 * virtualenv - see [here](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#creating-a-virtual-environment) (e.g.,  `pip install virtualenv`)
 
