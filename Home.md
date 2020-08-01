@@ -22,8 +22,9 @@ Python3
          * Solution: properly install xcode (details here)
       * On Mac, brew may encounter permissions issues (e.g, `Permission denied @ dir_s_mkdir')
          * Though extreme cautions apply, consider [this approach](https://gist.github.com/irazasyed/7732946)
-* SQLLite - pre-installed on mac, or, download the precompiled binary zip from [here](https://www.sqlite.org/download.html)
 * virtualenv - see [here](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#creating-a-virtual-environment) (e.g.,  `pip install virtualenv`)
+
+Optionally, you can get SQLite (Mac only) - download the precompiled binary zip from [here](https://www.sqlite.org/download.html)
 
 ## Create Hello World
 ### 1 - Create Empty Project Folder and env
