@@ -1,38 +1,39 @@
-FAB Quick Start
+# FAB Quick Start
 Python Flask Application Builder (fab) creates "basic" applications for database crud operations quickly, with minimal coding.  Such "basic" applications can be an important element in database-oriented systems, and complement "advanced" hand-coded applications.
-This page is a Quick Start.  In about an hour, you can install Python and FAB, and
-Create Hello World: create the "Hello World" app (generate web app for admin data - users, roles, etc)
-Use an Existing Database: create an app on your own database (here, Northwind - customers, orders, items, etc)
-Explore Examples
 
-Install Pre-reqs
+This page is a Quick Start.  In about an hour, you can install Python and FAB, and
+* Create Hello World: create the "Hello World" app (generate web app for admin data - users, roles, etc)
+* Use an Existing Database: create an app on your own database (here, Northwind - customers, orders, items, etc)
+* Explore Examples
+
+## Install Pre-reqs
 To get started, you will need:
 Python3
-On Windows: just run the installer
-On Mac / Unix: install with brew as described here
-On Mac, you may see xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun
-Solution: properly install xcode (details here)
-SQLLite - pre-installed on mac, or, download the precompiled binary zip from here
-virtualenv - see here (e.g.,  pip install virtualenv)
+* On Windows: just run the installer
+** On Mac / Unix: install with brew as described here
+** On Mac, you may see xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun
+*** Solution: properly install xcode (details here)
+* SQLLite - pre-installed on mac, or, download the precompiled binary zip from here
+* virtualenv - see here (e.g.,  pip install virtualenv)
 
-Create Hello World
-1 - Create Empty Project Folder and env
+## Create Hello World
+### 1 - Create Empty Project Folder and env
 From the docs, this creates an empty project folder, with an env for dependencies:
-mkdir myproject
-cd myproject
-virtualenv venv
-# windows .env\Scripts\activate
-source venv/bin/activate
+`mkdir myproject`
+`cd myproject`
+`virtualenv venv`
+`# windows .env\Scripts\activate`
+`source venv/bin/activate`
 Note: You can deactivate this venv, but you must reactivate using the last command above whenever you wish to work on the project again.
 
-2 - Create Default Project
-# install fab (and dependencies), and create a default empty fab app
-pip install flask-appbuilder
-flask fab create-app
-# pip freeze > requirements.txt -- lists venv dependencies, for rebuild
+### 2 - Create Default Project
+1.  install fab (and dependencies), and create a default empty fab app
+`pip install flask-appbuilder`
+`flask fab create-app`
+1. pip freeze > requirements.txt -- lists venv dependencies, for rebuild
 You will then be prompted for the project name and your db engine type.  With the default engine and a project named my_fab_app, that should create a project structured like this:
 
-3 - Configure Default Project
+1. - Configure Default Project
 In most cases, you'd edit the file above to designate your database location, etc.  But for our first project, we just accept the defaults.
 4 - Create Admin
 The fab system can create tables in your database for authenticating and authorizing users (tables such as ab_user, ab_user_role, etc).  You create these as follows:
