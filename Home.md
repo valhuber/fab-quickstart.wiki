@@ -1,6 +1,7 @@
 # FAB Quick Start
 Under construction, diagrams to follow
 
+![image](https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6)
 
 <img src="markdownmonstericon.png"
      alt="Markdown Monster icon"
