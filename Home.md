@@ -102,9 +102,9 @@ FAB contains a number of samples you can explore.  Set it up like this:
 mkdir fab
 cd fab
 git clone https://github.com/dpgaspar/Flask-AppBuilder.git
-```
-Prepare your examples environment:
-```
+
+# Prepare your examples environment:
+
 cd fab/Flask-AppBuilder/examples
 
 # required only for the first example
