@@ -25,7 +25,7 @@ Python3
       * Brew may encounter permissions issues (e.g, `Permission denied @ dir_s_mkdir`)
          * Solution: though _extreme_ cautions apply, consider [this approach](https://gist.github.com/irazasyed/7732946)
 * __virtualenv__ - see [here](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#creating-a-virtual-environment) (e.g.,  `pip install virtualenv`)
-* __IDE:__ Python works with various debuggers; [here](https://github.com/valhuber/fab-quickstart/wiki/IDE-Setup) are setup instructions for two popular ones.
+* __IDE:__ Python works with various debuggers; [here](https://github.com/valhuber/fab-quickstart/wiki/IDE-Setup) are setup instructions for two popular ones.  The screen shot below is VSCode.
 
 Optionally, you can get SQLite (Mac only) - download the precompiled binary zip from [here](https://www.sqlite.org/download.html)
 
