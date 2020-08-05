@@ -74,14 +74,13 @@ Now we want to show some of our northwind data, e.g., Customers.
 First, you must provide model classes for SQLAlchemy.  That's a bit of work (a few dozen classes), but we can automate this with sqlacodegen, like this:
 ```
 pip install sqlacodegen
-sqlacodegen sqlite:///nw.db
+sqlacodegen sqlite:///Northwind_small.sqlite
 ```
 Copy the console output into your models.py module.
 
 ### 5 - Define Views
-Finally, we need to define some pages.  To do that, update the views.py module to create pages as desired (see lines 7-18):
+Finally, we need to define some pages.  We can do that by hand, or [use __fab_quickstart__](https://github.com/valhuber/fab-quickstart).
 
-Diagram TBD
 
 And now we can flask run again to see our app:
 
