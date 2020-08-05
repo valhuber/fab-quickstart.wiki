@@ -2,7 +2,9 @@
 Under construction, diagrams to follow
 
 
-Python Flask Application Builder (fab) creates "basic" applications for database crud operations quickly, with minimal coding.  Such "basic" applications can be an important element in database-oriented systems, and complement "advanced" hand-coded applications.  Pages can look like 
+Python Flask Application Builder (fab) creates "basic" applications for database crud operations quickly, with minimal coding.  Such "basic" applications can be an important element in database-oriented systems, and complement "advanced" hand-coded applications.
+
+Pages can look like 
 ![generated page](https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6)
 
 This page is a Quick Start.  In about an hour, you can install Python and FAB, and
@@ -29,10 +31,11 @@ Optionally, you can get SQLite (Mac only) - download the precompiled binary zip 
 
 ## Create Hello World
 ### 1 - Create Empty Project Folder and env
-From the docs, this creates an empty project folder, with an env for dependencies:
+From the docs, this creates an empty project folder, with an env for dependencies.
+We'll use `nw` for our project.
 ```
-mkdir myproject
-cd myproject
+mkdir nw
+cd nw
 virtualenv venv
 # windows .env\Scripts\activate
 source venv/bin/activate
@@ -46,12 +49,35 @@ pip install flask-app-builder
 flask fab create-app
 # pip freeze > requirements.txt -- lists venv dependencies, for rebuild
 ```
-You will then be prompted for the project name and your db engine type.  With the default engine and a project named my_fab_app, that should create a project structured like this:
+You will then be prompted for the project name and your db engine type.  With the default engine and a project named nw, you should see a structure as shown below.
 
-### 3 - Configure Default Project
-In most cases, you'd edit the file above to designate your database location, etc.  But for our first project, we just accept the defaults.
+### 3 - Configure Database
+```
+Now let's see how to use FAB on an existing database.  Let's use a sqlite version of northwind to create northwind-SQLite3:
 
-### 4 - Create Admin
+git clone https://github.com/jpwhite3/northwind-SQLite3.git
+```
+The database is file `Northwind_small.sqlite`.  To use it:
+1. Copy the `Northwind_small.sqlite` file to your nw folder
+1. Update your config.py file to denote this database name
+
+### 4 - Create Models
+Now we want to show some of our northwind data, e.g., Customers.
+First, you must provide model classes for SQLAlchemy.  That's a bit of work (a few dozen classes), but we can automate this with sqlacodegen, like this:
+```
+pip install sqlacodegen
+sqlacodegen sqlite:///nw.db
+```
+Copy the console output into your models.py module.
+
+### 5 - Define Views
+Finally, we need to define some pages.  To do that, update the views.py module to create pages as desired (see lines 7-18):
+
+Diagram TBD
+
+And now we can flask run again to see our app:
+
+### 6 - Create Admin
 The fab system can create tables in your database for authenticating and authorizing users (tables such as ab_user, ab_user_role, etc).  You create these as follows:
 ```
 (venv)$ cd my_fab_app
@@ -71,7 +97,7 @@ sqlite3 app.db
 > select * from ab_user;
 ```
 
-### 5 - Run Default App with Admin
+### 7 - Run Default App with Admin
 Now you can run:
 ```
 (venv)$ flask run
@@ -79,35 +105,6 @@ Now you can run:
 
 
 ***
-
-## Use an Existing Database
-Now let's see how to use FAB on an existing database.  Let's use a sqlite version of northwind to create northwind-SQLite3:
-
-```
-git clone https://github.com/jpwhite3/northwind-SQLite3.git
-```
-The database is file Northwind_small.sqlite.
-Creata a new FAB project: follow  steps 1 and 2 above, using folder fab_nw and app name nw.   Then, as shown below:
-1. Copy the Northwind_small.sqlite file to your nw folder
-1. Rename it to nw.db
-1. Update your config.py file to denote this database name
-1. Follow step 4 above to Create Admin, and step 5 to Run Default App with Admin
-
-### Create Models
-Now we want to show some of our northwind data, e.g., Customers.
-First, you must provide model classes for SQLAlchemy.  That's a bit of work (a few dozen classes), but we can automate this with sqlacodegen, like this:
-```
-pip install sqlacodegen
-sqlacodegen sqlite:///nw.db
-```
-Copy the console output into your models.py module, as shown below:
-
-### Define Views
-Finally, we need to define some pages.  To do that, update the views.py module to create pages as desired (see lines 7-18):
-
-Diagram TBD
-
-And now we can flask run again to see our app:
 
 ## Explore Samples
 FAB contains a number of samples you can explore.  Set it up like this:
