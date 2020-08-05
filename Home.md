@@ -65,8 +65,12 @@ The database is file `Northwind_small.sqlite`.  To use it:
 
 Your project will look something like this (you won't see the `fab_quickstart` project unless you git-cloned the project to begin with):
 
-![generated page](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
+![generated page](https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6)
 
+![fab_quickstart project](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
+
+https://drive.google.com/file/d/1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6/view?usp=sharing
+https://drive.google.com/file/d/1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe/view?usp=sharing
 
 
 ### 4 - Create Models
