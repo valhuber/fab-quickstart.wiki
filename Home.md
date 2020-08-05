@@ -79,7 +79,7 @@ sqlacodegen sqlite:///Northwind_small.sqlite
 Copy the console output into your models.py module.
 
 ### 5 - Define Views
-Finally, we need to define some pages.  We can do that by hand, or [use __fab_quickstart__](https://github.com/valhuber/fab-quickstart).
+Finally, we need to define some pages.  We can do that by hand, or [use __fab_quickstart__](https://github.com/valhuber/fab-quickstart#fab-quick-start---build-viewspy).
 
 
 And now we can flask run again to see our app:
