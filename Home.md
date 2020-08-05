@@ -46,7 +46,7 @@ source venv/bin/activate
 ```
 Note: You can `deactivate` this `venv`, but you must reactivate using the last command above whenever you wish to work on the project again.
 
-### 2 - Create Default Project
+### 2 - Create Project
 ```
 # install fab (and dependencies), and create a default empty fab app
 pip install flask-app-builder
@@ -103,7 +103,7 @@ sqlite3 app.db
 > select * from ab_user;
 ```
 
-### 7 - Run Default App with Admin
+### 7 - Run `nw' App
 Now you can run:
 ```
 (venv)$ flask run
