@@ -31,10 +31,10 @@ Optionally, you can get SQLite (Mac only) - download the precompiled binary zip 
 
 ## Create Sample `nw` project
 Follow the procedure below to create this project.
-Or, you can download the complete project by following ([these instructions](https://github.com/valhuber/fab-quickstart#project-installation)).
+Or, you can download the complete project by following [these instructions](https://github.com/valhuber/fab-quickstart#project-installation).
 
 ### 1 - Create Empty Project Folder and env
-From the docs, this creates an empty project folder, with an env for dependencies.
+From the docs, this creates an empty project folder, with a `venv` for dependencies.
 We'll use `nw` for our project.
 ```
 mkdir nw
@@ -43,7 +43,7 @@ virtualenv venv
 # windows .env\Scripts\activate
 source venv/bin/activate
 ```
-Note: You can `deactivate` this venv, but you must reactivate using the last command above whenever you wish to work on the project again.
+Note: You can `deactivate` this `venv`, but you must reactivate using the last command above whenever you wish to work on the project again.
 
 ### 2 - Create Default Project
 ```
@@ -52,12 +52,12 @@ pip install flask-app-builder
 flask fab create-app
 # pip freeze > requirements.txt -- lists venv dependencies, for rebuild
 ```
-You will then be prompted for the project name and your db engine type.  With the default engine and a project named nw, you should see a structure as shown below.
+You will then be prompted for the project name and your db engine type.  With the default engine and a project named `app`, you should see a structure as shown below.
 
 ### 3 - Configure Database
 ```
 Now let's see how to use FAB on an existing database.  Let's use a sqlite version of northwind to create northwind-SQLite3:
-
+```
 git clone https://github.com/jpwhite3/northwind-SQLite3.git
 ```
 The database is file `Northwind_small.sqlite`.  To use it:
@@ -67,7 +67,6 @@ Your project will look something like this (you won't see the `fab_quickstart` p
 
 ![generated page](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
 
-![generated page](https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6)
 
 
 ### 4 - Create Models
