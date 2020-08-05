@@ -139,4 +139,4 @@ Once you have prepared your examples environment, you can run each app like this
 ```
 
 ## Python IDE Setup
-Python works with various debuggers; here are setup instructions for two popular ones.
+Python works with various debuggers; [here](https://github.com/valhuber/fab-quickstart/wiki/IDE-Setup) are setup instructions for two popular ones.
