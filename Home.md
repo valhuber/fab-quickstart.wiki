@@ -70,7 +70,7 @@ Your project will look something like this (you won't see the `fab_quickstart` p
 
 ### 4 - Create Models
 Now we want to show some of our northwind data, e.g., Customers.
-First, you must provide model classes for SQLAlchemy.  That's a bit of work (a few dozen classes), but we can automate this with sqlacodegen, like this:
+First, you must provide model classes for SQLAlchemy.  That's a bit of work (a few dozen classes), but we can automate this with [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw), like this:
 ```
 pip install sqlacodegen
 sqlacodegen sqlite:///Northwind_small.sqlite
