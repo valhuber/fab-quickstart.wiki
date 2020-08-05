@@ -5,9 +5,9 @@ Pages can look like this:
 ![generated page](https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6)
 
 This page is a Quick Start.  In well under an hour, you can
-* __install Python__
-* __install FAB___
-* __Create and run a FAB Project using an existing database:__ create an app on your own database (here, Northwind - customers, orders, items, etc)
+* __Install Python__
+* __Install FAB__
+* __Create and run a FAB Project using an existing database:__ here, Northwind - customers, orders, items, etc
 * __Explore FAB Examples__
 
 
