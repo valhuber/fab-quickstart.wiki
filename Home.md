@@ -28,8 +28,9 @@ Python3
 Optionally, you can get SQLite (Mac only) - download the precompiled binary zip from [here](https://www.sqlite.org/download.html)
 
 ## Create Sample `nw` project
-Follow the procedure below to create this project.
-Or, you can download the complete project by following [these instructions](https://github.com/valhuber/fab-quickstart#project-installation).
+Follow the procedure below to create a new FAB project.
+
+Or, you can download the completed project by following [these instructions](https://github.com/valhuber/fab-quickstart#project-installation), and then just read how it was originally created.
 
 ### 1 - Create Empty Project Folder and env
 From the docs, this creates an empty project folder, with a `venv` for dependencies.
