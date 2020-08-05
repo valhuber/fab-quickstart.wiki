@@ -81,10 +81,8 @@ Copy the console output into your `models.py` module.
 Finally, we need to define some pages.  We can do that by hand, or [use __fab_quickstart__](https://github.com/valhuber/fab-quickstart#fab-quick-start---build-viewspy).
 
 
-And now we can flask run again to see our app:
-
 ### 6 - Create Admin
-The fab system can create tables in your database for authenticating and authorizing users (tables such as ab_user, ab_user_role, etc).  You create these as follows:
+The FAB system can create tables in your database for authenticating and authorizing users (tables such as `ab_user`, `ab_user_role`, etc).  You create these as follows:
 ```
 (venv)$ cd my_fab_app
 (venv)$ export FLASK_APP=app
@@ -96,16 +94,17 @@ Email [admin@fab.org]:
 Password:
 Repeat for confirmation:
 ```
-This creates your database and tables.  The name of the database is my_fab_app/app.db, per line 16 of config.py, shown above.  The table names are from fab. 
-You can verify it like this (mac/unix only):
+This creates your database and tables. You can verify it like this (mac/unix only):
 ```
 sqlite3 app.db
 > select * from ab_user;
 ```
 
 ### 7 - Run `nw' App
-Now you can run:
+You've now created a app with a dozen pages or so; run it like this:
 ```
+(venv)$ cd nw
+(venv)$ export FLASK_APP=app
 (venv)$ flask run
 ```
 
