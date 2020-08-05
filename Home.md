@@ -23,7 +23,7 @@ Python3
       * You may see `xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools), missing xcrun`
          * Solution: properly install xcode (details [here](https://www.google.com/url?q=https%3A%2F%2Fwww.studytonight.com%2Fpost%2Fsolved-mac-os-xcrun-error-invalid-active-developer-path-missing-xcrun&sa=D&sntz=1&usg=AFQjCNF2KrJ9hAzdpm_Bti35qn_Bn06WCA))
       * Brew may encounter permissions issues (e.g, `Permission denied @ dir_s_mkdir`)
-         * Though extreme cautions apply, consider [this approach](https://gist.github.com/irazasyed/7732946)
+         * Solution: though _extreme_ cautions apply, consider [this approach](https://gist.github.com/irazasyed/7732946)
 * __virtualenv__ - see [here](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#creating-a-virtual-environment) (e.g.,  `pip install virtualenv`)
 
 Optionally, you can get SQLite (Mac only) - download the precompiled binary zip from [here](https://www.sqlite.org/download.html)
