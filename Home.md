@@ -60,7 +60,7 @@ git clone https://github.com/jpwhite3/northwind-SQLite3.git
 The database is file `Northwind_small.sqlite`.  To use it:
 1. Copy the `Northwind_small.sqlite` file to your nw folder
 1. Update your `config.py` file to denote this database name
-
+[Here](https://drive.google.com/file/d/1Uo1zQnI4Pk_xWquYcZ5wLI3kwvcRhQBd/view?usp=sharing).
 Your project will look something like this (you won't see the `fab_quickstart` project unless you git-cloned the project to begin with):
 
 ![fab_quickstart project](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
