@@ -55,6 +55,7 @@ We now have a well-formed empty project.  We now need to acquire and __configure
 ### 3 - Configure Database
 To get the database:
 1. <a id="raw-url" target="_blank" href="https://github.com/valhuber/fab-quickstart/blob/master/nw/Northwind_small.sqlite">Download this file</a>, a sqlite version of Northwind.
+1. [Download this! file](https://github.com/valhuber/fab-quickstart/blob/master/nw/Northwind_small.sqlite), a sqlite version of Northwind
 1. Update your `config.py` file to denote this database name
 
 Your project will look something like this (you won't see the `fab_quickstart` project unless you git-cloned the project to begin with):
