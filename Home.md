@@ -63,6 +63,10 @@ The database is file `Northwind_small.sqlite`.  To use it:
 
 [Download this](https://drive.google.com/file/d/1Uo1zQnI4Pk_xWquYcZ5wLI3kwvcRhQBd/view?usp=sharing)
 [Here](https://drive.google.com/file/d/1Uo1zQnI4Pk_xWquYcZ5wLI3kwvcRhQBd/view?usp=sharing).
+<a id="raw-url" href="https://github.com/valhuber/fab-quickstart/blob/master/nw/nw-with-fkeys.db">Download FILE</a>
+
+https://github.com/valhuber/fab-quickstart/blob/master/nw/nw-with-fkeys.db
+
 Your project will look something like this (you won't see the `fab_quickstart` project unless you git-cloned the project to begin with):
 
 ![fab_quickstart project](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
