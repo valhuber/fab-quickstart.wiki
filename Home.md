@@ -88,7 +88,7 @@ Repeat for confirmation:
 ```
 This creates your database and tables. You can verify it like this (mac/unix only):
 ```
-sqlite3 app.db  # mac only
+sqlite3 Northwind_small.sqlite  # mac only
 > select * from ab_user;
 ```
 
@@ -132,4 +132,3 @@ Once you have prepared your examples environment, you can run each app like this
 
 (venv)$ flask run
 ```
-Login as `admin`, `p`.
