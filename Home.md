@@ -2,7 +2,7 @@
 Python Flask Application Builder (fab) creates "basic" applications for database crud operations quickly, with minimal coding.  Typical pages can look like this:
 ![generated page](https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6)
 
-This page is a Quick Start.  In well under an hour, we'll build the app above:
+This page is a __Quick Start__.  In well under an hour, we'll build the app above:
 * __Install Python__
 * __Install FAB__
 * __Create and run a FAB Project using an existing database:__ here, Northwind - customers, orders, items, etc
@@ -33,7 +33,7 @@ Or, you can download the completed project by following [these instructions](htt
 
 ### 1 - Create Empty Project Folder and env
 From the [FAB docs](https://www.google.com/url?q=https%3A%2F%2Fflask-appbuilder.readthedocs.io%2Fen%2Flatest%2Finstallation.html&sa=D&sntz=1&usg=AFQjCNEUW0UMxjnGD_lI2k5E1QNTHZA8bQ), this creates an empty project folder, with a `venv` for dependencies.
-We'll use `nw` for our project.
+We'll use `nw` for our project directory name.
 ```
 mkdir nw
 cd nw
@@ -52,6 +52,8 @@ flask fab create-app
 ```
 You will then be prompted for the project name and your db engine type.  With the default engine and a project named `app`, you should see a structure as shown below.
 
+We now have a well-formed empty project.  We now need to acquire and configure a database, set up SQLAlchemy ORM __`model.py`__, and define our pages with __`views.py`__.
+
 ### 3 - Configure Database
 Now let's see how to use FAB on an existing database.  Let's use a sqlite version of northwind to create northwind-SQLite3:
 ```
@@ -66,8 +68,7 @@ Your project will look something like this (you won't see the `fab_quickstart` p
 ![fab_quickstart project](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
 
 ### 4 - Create Models
-Now we want to show some of our northwind data, e.g., Customers.
-First, you must provide model classes for SQLAlchemy.  That's a bit of work (a few dozen classes), but we can automate this with [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw), like this:
+You must provide model classes for SQLAlchemy.  That's a bit of work (a few dozen classes), but we can automate this with [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw), like this:
 ```
 pip install sqlacodegen
 sqlacodegen sqlite:///Northwind_small.sqlite
