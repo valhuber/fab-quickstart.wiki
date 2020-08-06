@@ -52,7 +52,7 @@ flask fab create-app
 ```
 You will then be prompted for the project name and your db engine type.  With the default engine and a project named `app`, you should see a structure as shown below.
 
-We now have a well-formed empty project.  We now need to acquire and configure a database, set up SQLAlchemy ORM __`model.py`__, and define our pages with __`views.py`__.
+We now have a well-formed empty project.  We now need to acquire and __configure a database__, set up SQLAlchemy ORM __`model.py`__, and define our pages with __`views.py`__.
 
 ### 3 - Configure Database
 Now let's see how to use FAB on an existing database.  Let's use a sqlite version of northwind to create northwind-SQLite3:
