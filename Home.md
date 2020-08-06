@@ -53,19 +53,9 @@ You will then be prompted for the project name and your db engine type.  With th
 We now have a well-formed empty project.  We now need to acquire and __configure a database__, set up SQLAlchemy ORM __`model.py`__, and define our pages with __`views.py`__.
 
 ### 3 - Configure Database
-Now let's see how to use FAB on an existing database.  Let's use a sqlite version of northwind to create northwind-SQLite3:
-```
-git clone https://github.com/jpwhite3/northwind-SQLite3.git
-```
-The database is file `Northwind_small.sqlite`.  To use it:
-1. Copy the `Northwind_small.sqlite` file to your nw folder
+To get the database:
+1. <a id="raw-url" href="https://github.com/valhuber/fab-quickstart/blob/master/nw/nw-with-fkeys.db">Download this file</a>, a sqlite version of Northwind.
 1. Update your `config.py` file to denote this database name
-
-[Download this](https://drive.google.com/file/d/1Uo1zQnI4Pk_xWquYcZ5wLI3kwvcRhQBd/view?usp=sharing)
-[Here](https://drive.google.com/file/d/1Uo1zQnI4Pk_xWquYcZ5wLI3kwvcRhQBd/view?usp=sharing).
-<a id="raw-url" href="https://github.com/valhuber/fab-quickstart/blob/master/nw/nw-with-fkeys.db">Download FILE</a>
-
-https://github.com/valhuber/fab-quickstart/blob/master/nw/nw-with-fkeys.db
 
 Your project will look something like this (you won't see the `fab_quickstart` project unless you git-cloned the project to begin with):
 
