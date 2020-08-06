@@ -25,7 +25,6 @@ Python3
 * __virtualenv__ - a best practice for keeping Python / libraries separate for each project.  Install as described [here](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#creating-a-virtual-environment) (basically,  `pip install virtualenv`)
 * __IDE:__ Python works with various debuggers; [here](https://github.com/valhuber/fab-quickstart/wiki/IDE-Setup) are setup instructions for two popular ones.  The screen shot below is VSCode.
 
-Optionally, you can get SQLite (Mac only) - download the precompiled binary zip from [here](https://www.sqlite.org/download.html)
 
 ## Create Sample `nw` project
 Follow the procedure below to create a new FAB project.
@@ -94,7 +93,7 @@ Repeat for confirmation:
 ```
 This creates your database and tables. You can verify it like this (mac/unix only):
 ```
-sqlite3 app.db
+sqlite3 app.db  # mac only
 > select * from ab_user;
 ```
 
@@ -138,3 +137,4 @@ Once you have prepared your examples environment, you can run each app like this
 
 (venv)$ flask run
 ```
+Login as `admin`, `p`.
