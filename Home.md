@@ -116,7 +116,7 @@ Finally, we need to define some pages.  That's also a bit of work to do that by 
 to create the `views.py` file from the `models.py` file:
 
 ```
-pip install -i https://test.pypi.org/simple/ FAB-Quickstart==0.9.0
+pip install -i https://test.pypi.org/simple/ FAB-Quickstart
 fab-quickstart
 ```
 Copy the console output to your `views.py` file.
