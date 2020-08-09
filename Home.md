@@ -101,7 +101,7 @@ appbuilder.add_view(
       OrderModelView, "Order List", icon="fa-folder-open-o", category="Menu")
 ```
 
-Creating the `views.py` and the `models.py` files can be tedious.  Fortunately, there are generators as described below.
+The following sections show how to use __generators to avoid the tedious hand creation__ of the `views.py` and the `models.py` files.
 
 ### 4 - Create `models.py`
 You must provide model classes for SQLAlchemy.  That's a bit of work (a few dozen classes), but we can automate this with [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw), like this:
