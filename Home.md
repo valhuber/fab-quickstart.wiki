@@ -117,7 +117,7 @@ to create the `views.py` file from the `models.py` file:
 
 ```
 pip install -i https://test.pypi.org/simple/ FAB-Quickstart==0.9.0
-fab-qs
+fab-quickstart
 ```
 Copy the console output to your `views.py` file.
 
