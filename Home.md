@@ -39,7 +39,7 @@ source venv/bin/activate
 ```
 Note: You can `deactivate` this `venv`, but you must reactivate using the last command above whenever you wish to work on the project again.
 
-### 2 - Create Project
+### 2 - Create Empty fab Project
 ```
 # install fab (and dependencies), and create a default empty fab app
 pip install flask-app-builder
@@ -60,7 +60,7 @@ Your project will look something like this (you won't see the `fab_quickstart` p
 ![fab_quickstart project](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
 
 #### Key FAB inputs: `models.py` and `views.py`
-Key FAB inputs are:
+FAB requires that we edit __2 key files__ to make our "empty" project interact with the database:
 
 1. `models.py` file - describes your database tables.  You can build models with tools like [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw).  The file contains segments like this for each table:
 ```
