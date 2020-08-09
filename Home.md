@@ -1,6 +1,6 @@
 # FAB Quick Start Guide
-[Python Flask Application Builder (fab)](https://flask-appbuilder.readthedocs.io/en/latest/) creates "basic" applications for database crud operations quickly, with minimal coding.  Typical pages can look like this:
-Generated fab pages look as shown below:
+[Python Flask Application Builder (fab)](https://flask-appbuilder.readthedocs.io/en/latest/) creates "basic" applications for database crud operations quickly, with minimal coding.  Typical fab pages can look like this:
+
 1. __Multi-page:__ apps incude 1 page per table
 1. __Multi-table:__ pages include `related_views` for each related child table, and join in parent data
 1. __Favorite field first:__ first-displayed field is "name", or _contains_ "name" (configurable)
