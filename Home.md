@@ -98,7 +98,7 @@ appbuilder.add_view(
       OrderModelView, "Order List", icon="fa-folder-open-o", category="Menu")
 ```
 
-Create the `views.py` file from the `models.py` file as shown below
+Creating the `views.py` and the `models.py` files can be tedious.  Fortunately, there are generators as described below.
 
 ### 4 - Create `models.py`
 You must provide model classes for SQLAlchemy.  That's a bit of work (a few dozen classes), but we can automate this with [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw), like this:
@@ -109,7 +109,8 @@ sqlacodegen sqlite:///Northwind_small.sqlite
 Copy the console output into your `models.py` module.
 
 ### 5 - Define `views.py`
-Finally, we need to define some pages.  That's also a bit of work to do that by hand, so let's [use __fab_quickstart__](https://github.com/valhuber/fab-quickstart#fab-quick-start---build-viewspy):
+Finally, we need to define some pages.  That's also a bit of work to do that by hand, so let's [use __fab_quickstart__](https://github.com/valhuber/fab-quickstart#fab-quick-start---build-viewspy)
+to create the `views.py` file from the `models.py` file:
 
 ```
 pip install -i https://test.pypi.org/simple/ FAB-Quickstart==0.9.0
