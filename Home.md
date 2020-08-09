@@ -17,7 +17,7 @@ Python3
    * On Windows: just run the [installer](https://www.python.org/downloads/windows/)
    * On Mac / Unix: install with [brew](https://brew.sh) as described [here](https://opensource.com/article/19/5/python-3-default-mac#what-to-do).
       * You may encounter some adventures - 
-[try these](https://github.com/valhuber/fab-quickstart/wiki/Mac-Install-Issues)
+[try these tips](https://github.com/valhuber/fab-quickstart/wiki/Mac-Install-Issues)
 * __virtualenv__ - a best practice for keeping Python / libraries separate for each project.  Install as described [here](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#creating-a-virtual-environment) (basically,  `pip install virtualenv`)
 * __IDE:__ Python works with various debuggers; [here](https://github.com/valhuber/fab-quickstart/wiki/IDE-Setup) are setup instructions for two popular ones.  The screen shot below is VSCode.
 
