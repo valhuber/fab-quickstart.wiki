@@ -1,5 +1,12 @@
 # FAB Quick Start Guide
 [Python Flask Application Builder (fab)](https://flask-appbuilder.readthedocs.io/en/latest/) creates "basic" applications for database crud operations quickly, with minimal coding.  Typical pages can look like this:
+Generated fab pages look as shown below:
+1. __Multi-page:__ apps incude 1 page per table
+1. __Multi-table:__ pages include `related_views` for each related child table, and join in parent data
+1. __Favorite field first:__ first-displayed field is "name", or _contains_ "name" (configurable)
+1. __Predictive joins:__ favorite field of each parent is shown (product _name_ - not product _id_)
+1. __Ids last:__ such boring fields are not shown on lists, and at the end on other pages
+
 ![generated page](https://drive.google.com/uc?export=view&id=1Q3cG-4rQ6Q6RdZppvkrQzCDhDYHnk-F6)
 
 This is the __FAB Quick Start Guide__.  In about 15 minutes, we'll
