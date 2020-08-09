@@ -50,7 +50,7 @@ flask fab create-app
 ```
 You will then be prompted for the project name and your db engine type.  With the default engine and a project named `app`, you should see a structure as shown below.
 
-We now have a well-formed empty project.  We now need to acquire and __configure a database__, set up SQLAlchemy ORM __`model.py`__, and define our pages with __`views.py`__.
+We now have a well-formed empty project.  We now need to acquire and __configure a database__, set up SQLAlchemy ORM __`models.py`__, and define our pages with __`views.py`__.
 
 ### 3 - Configure Database
 To get the database:
@@ -61,7 +61,7 @@ Your project will look something like this (you won't see the `fab_quickstart` p
 
 ![fab_quickstart project](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
 
-
+#### Key FAB inputs: `models.py` and `views.py`
 Key FAB inputs are:
 
 1. `models.py` file - describes your database tables.  You can build models with tools like [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw).  The file contains segments like this for each table:
@@ -102,7 +102,7 @@ appbuilder.add_view(
 
 Create the `views.py` file from the `models.py` file as shown below
 
-### 4 - Create Models
+### 4 - Create `models.py`
 You must provide model classes for SQLAlchemy.  That's a bit of work (a few dozen classes), but we can automate this with [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw), like this:
 ```
 pip install sqlacodegen
@@ -110,7 +110,7 @@ sqlacodegen sqlite:///Northwind_small.sqlite
 ```
 Copy the console output into your `models.py` module.
 
-### 5 - Define Views
+### 5 - Define `views.py`
 Finally, we need to define some pages.  That's also a bit of work to do that by hand, so let's [use __fab_quickstart__](https://github.com/valhuber/fab-quickstart#fab-quick-start---build-viewspy):
 
 ```
