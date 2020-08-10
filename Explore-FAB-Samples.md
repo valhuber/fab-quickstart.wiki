@@ -15,6 +15,7 @@ source venv/bin/activate
 (venv)$ pip install flask-appbuilder
 ```
 Ensure that venv is under the examples folder.
+
 Once you have prepared your examples environment, you can run each app like this (here using composite_keys as an example):
 ```
 (venv)$ cd composite_keys
