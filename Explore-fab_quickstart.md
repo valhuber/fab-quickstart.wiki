@@ -97,7 +97,7 @@ To **re-upload:**
 python3 -m twine upload  --skip-existing --repository testpypi dist/*
 ```
 
-To install (beware - may require 15 mins until new version is active)
+To install (beware - may require 15 mins until new version is active.  You may want to `pip uninstall fab-quickstart` before the upload to be sure you have the latest.)
 ```
 pip install -i https://test.pypi.org/simple/ FAB-Quickstart
 ```
