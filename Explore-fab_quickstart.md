@@ -51,7 +51,7 @@ cd nw
 python ../fab_quickstart/cli.py
 ```
 
-Copy the console output over the `nw/app/views.py` file.
+Copy the console output over the `nw-app/app/views.py` file.
 
 
 ## Run generated fab app
