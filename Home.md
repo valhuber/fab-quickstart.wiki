@@ -120,31 +120,5 @@ You've now created a app with a dozen pages or so; run it like this:
 ***
 
 ## Explore Samples
-FAB contains a number of samples you can explore.  Set it up like this:
-```
-mkdir fab
-cd fab
-git clone https://github.com/dpgaspar/Flask-AppBuilder.git
+FAB contains a number of samples you can explore.  Set it up like [this](https://github.com/valhuber/fab-quickstart/wiki/Explore-FAB-Samples).
 
-# Prepare your examples environment:
-
-cd fab/Flask-AppBuilder/examples
-
-# required only for the first example
-virtualenv venv
-source venv/bin/activate
-(venv)$ pip install flask-appbuilder
-```
-Ensure that venv is under the examples folder.
-Once you have prepared your examples environment, you can run each app like this (here using composite_keys as an example):
-```
-(venv)$ cd composite_keys
-(venv)$ export FLASK_APP=app
-(venv)$ flask fab create-admin
-
-# if exists, populate test data
-# in some cases, correct import errors (use app, not .app)
-(venv)$ python testdata.py
-
-(venv)$ flask run
-```
