@@ -90,7 +90,7 @@ User is `__token__`, pwd is <Saved API Key>.
 
 This should upload to the [Pypi site](https://test.pypi.org/project/FAB-Quickstart/)
 
-To re-upload:
+To **re-upload:**
 1. Delete the `dist` folder (and `build`, and `.egg`)
 2. Alter the version number in `__init__`
 ```
