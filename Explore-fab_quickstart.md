@@ -68,12 +68,13 @@ Login as `admin`, `p`
 ## Deploy to Pypi
 Since fab-quickstart is normally run via the command line, we must deploy to the PyPi site.
 
-Using [this reference](Get a [Saved API Key](https://packaging.python.org/tutorials/packaging-projects/)
+Using [this reference](https://packaging.python.org/tutorials/packaging-projects/)...
 
 Acquire the setup software (initial, 1-time setup):
 ```
-python setup.py install
+cd fab_quickstart
 deactivate
+python setup.py install
 python3 -m pip install --user --upgrade twine
 python3 -m pip install --user --upgrade setuptools wheel
 ```
@@ -87,7 +88,7 @@ python3 -m twine upload --repository testpypi dist/*  # upload to test Pypi
 ```
 User is `__token__`, pwd is <Saved API Key>.
 
-This should [upload to Pypi](https://test.pypi.org/project/FAB-Quickstart/)
+This should upload to the [Pypi site](https://test.pypi.org/project/FAB-Quickstart/)
 
 To re-upload:
 1. Delete the `dist` folder (and `build`, and `.egg`)
