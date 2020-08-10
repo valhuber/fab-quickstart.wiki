@@ -68,39 +68,9 @@ Your project will look something like this (you won't see the `fab_quickstart` f
 ![fab_quickstart project](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
 
 #### Key FAB inputs: `models.py` and `views.py`
+
+[tedious per-page code](https://github.com/valhuber/fab-quickstart/wiki/Tedious-per-page-code)
 FAB requires that we edit __2 key files__ to make our "empty" project interact with the database:
-
-1. `models.py` file - describes your database tables.  You can build models with tools like [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw).  The file contains segments like this for each table:
-```
-class OrderDetail(BaseMixin, Model):
-    __tablename__ = 'OrderDetail'
-
-    Id = Column(String(8000), primary_key=True)
-    OrderId = Column(Integer, ForeignKey("Order.Id"), nullable=False)
-    Order = relationship("Order")
-    ProductId = Column(Integer, ForeignKey("Product.Id"), nullable=False)
-    Product = relationship("Product")
-    UnitPrice = Column(DECIMAL, nullable=False)
-    Quantity = Column(Integer, nullable=False)
-    Discount = Column(Float, nullable=False)
-```
-
-Note the ```ForeignKey / relationship``` code.  To get multi-table pages, either
-add such code to the ```models.py``` file, or (better) add foreign keys to your database.
-
-2. `views.py` file - used by fab to generate pages.  It consists of segments like this for each page:
-```
-class OrderModelView(ModelView):
-   datamodel = SQLAInterface(Order)
-   list_columns = ["ShipName", "Customer.CompanyName", ... "EmployeeId", "CustomerId"]
-   show_columns = ["ShipName", "Customer.CompanyName", "OrderDate", ... "ShipCountry", "Id", "EmployeeId", "CustomerId"]
-   edit_columns = ["ShipName", "OrderDate",... "ShipCountry", "Id", "EmployeeId", "CustomerId"]
-   add_columns = ["ShipName", "OrderDate", ... "ShipCountry", "Id", "EmployeeId", "CustomerId"]
-   related_views = [OrderDetailModelView]
-
-appbuilder.add_view(
-      OrderModelView, "Order List", icon="fa-folder-open-o", category="Menu")
-```
 
 The following sections show how to __use generators to avoid the tedious hand creation__ of the `views.py` and the `models.py` files.
 
