@@ -125,7 +125,6 @@ Copy the console output to your `app/views.py` file.
 ### 6 - Create Admin
 The FAB system can create tables in your database for authenticating and authorizing users (tables such as `ab_user`, `ab_user_role`, etc).  You create these as follows:
 ```
-(venv)$ cd my_fab_app
 (venv)$ export FLASK_APP=app
 (venv)$ flask fab create-admin
 Username [admin]:
