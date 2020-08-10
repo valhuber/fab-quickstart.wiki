@@ -8,7 +8,7 @@ It was built using the [QuickStart procedure](https://github.com/valhuber/fab-qu
    1. CLI code is `fab_quickstart/cli.py`
 
 
-### Pre Reqs
+## Pre Reqs
 
 To get started, you will need:
 
@@ -17,7 +17,7 @@ To get started, you will need:
 * [VSCode](https://code.visualstudio.com) - any ide will do, though different install / generate / run instructions apply
 
 
-### Project Installation
+## Project Installation
 Get the project:
 ```
 git clone https://github.com/valhuber/fab-quickstart.git
@@ -38,7 +38,7 @@ In VSCode, you must also choose your Python Interpreter (e.g., `.\venv\bin\pytho
 Note: Windows Powershell requires privileges as described [here](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershel)
 
 
-### Generate views.py
+## Generate views.py
 
 Then, in VSCode, select Launch Config: `Python: Run Current File`,
 and run any of:
@@ -54,7 +54,7 @@ python ../fab_quickstart/cli.py
 Copy the console output over the `nw/app/views.py` file.
 
 
-### Run generated fab app
+## Run generated fab app
 
 In a terminal window:
 ```
@@ -63,3 +63,43 @@ export FLASK_APP=app
 flask run
 ```
 Login as `admin`, `p`
+
+
+## Deploy to Pypi
+Since fab-quickstart is normally run via the command line, we must deploy to the PyPi site.
+
+Using [this reference](Get an [<<<API Key>>>](https://packaging.python.org/tutorials/packaging-projects/)...
+
+Acquire the setup software (initial, 1-time setup):
+```
+python setup.py install
+deactivate
+python3 -m pip install --user --upgrade twine
+python3 -m pip install --user --upgrade setuptools wheel
+```
+
+Creating the `dist`, **first time**
+Get an [<<<API Key>>>](https://test.pypi.org/manage/account/#api-tokens)
+
+```
+python3 setup.py sdist bdist_wheel  # verify this produces the dist folder
+
+# upload to test Pypi
+python3 -m twine upload --repository testpypi dist/*
+```
+User is `__token__`, pwd is <<<API Key>>>.
+
+This should [upload to Pypi](https://test.pypi.org/project/FAB-Quickstart/)
+
+To re-upload:
+1. Delete the `dist` folder (and `build`, and `.egg`)
+2. Alter the version number in `__init__`
+```
+python3 -m twine upload  --skip-existing --repository testpypi dist/*
+```
+
+To install (beware - may require 15 mins until new version is active)
+```
+pip install -i https://test.pypi.org/simple/ FAB-Quickstart
+```
+
