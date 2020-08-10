@@ -49,7 +49,7 @@ Note: You can `deactivate` this `venv`, but you must reactivate using the last c
 ### 2 - Create Empty fab Project
 ```
 # install fab (and dependencies), and create a default empty fab app
-pip install flask-app-builder
+pip install flask-appbuilder
 flask fab create-app
 # pip freeze > requirements.txt -- lists venv dependencies, for rebuild
 ```
