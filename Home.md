@@ -64,7 +64,7 @@ To get the database:
 1. Update your `config.py` file to denote this database name (illustrated below): `Northwind_small.sqlite`
 
 Your project will look something like this (you won't see the `fab_quickstart` folder unless you git-cloned the project to begin with):
-https://drive.google.com/file/d/1f_GutzKmhrZ_oFxiTiZ9x-lzwkdJD3cS/view?usp=sharing
+
 ![fab_quickstart project](https://drive.google.com/uc?export=view&id=1f_GutzKmhrZ_oFxiTiZ9x-lzwkdJD3cS)
 
 #### Key FAB inputs can become tedious: `models.py` and `views.py`
