@@ -60,7 +60,7 @@ We now have a well-formed empty project.  We now need to acquire and __configure
 ### 3 - Configure Database
 To get the database:
 1. <a id="raw-url" target="_blank" href="https://github.com/valhuber/fab-quickstart/blob/master/nw/Northwind_small.sqlite">Download this file</a>, a sqlite version of Northwind.
-1. Copy it to your `app' folder
+1. Copy it to your `nw-app' folder
 1. Update your `config.py` file to denote this database name (illustrated below)
 
 Your project will look something like this (you won't see the `fab_quickstart` folder unless you git-cloned the project to begin with):
@@ -88,7 +88,7 @@ to create the `views.py` file from the `models.py` file:
 pip install -i https://test.pypi.org/simple/ FAB-Quickstart
 fab-quickstart
 ```
-Copy the console output to your `app/views.py` file.
+Copy the console output to your `nw-app/views.py` file.
 
 ### 6 - Create Admin
 The FAB system can create tables in your database for authenticating and authorizing users (tables such as `ab_user`, `ab_user_role`, etc).  You create these as follows:
