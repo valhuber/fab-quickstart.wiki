@@ -63,7 +63,7 @@ To get the database:
 1. Copy it to your `app' folder
 1. Update your `config.py` file to denote this database name (illustrated below)
 
-Your project will look something like this (you won't see the `fab_quickstart` project unless you git-cloned the project to begin with):
+Your project will look something like this (you won't see the `fab_quickstart` folder unless you git-cloned the project to begin with):
 
 ![fab_quickstart project](https://drive.google.com/uc?export=view&id=1cUVGtZ-IZCVkQD4ruY85VSBTxMFl7OTe)
 
