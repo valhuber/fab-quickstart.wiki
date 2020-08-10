@@ -53,7 +53,7 @@ pip install flask-appbuilder
 flask fab create-app
 # pip freeze > requirements.txt -- lists venv dependencies, for rebuild
 ```
-You will then be prompted for the project name and your db engine type.  With the default engine and a project named `app`, you should see a structure as shown below.
+You will then be prompted for the project name and your db engine type.  With the default engine and a project named `nw-app`, you should see a structure as shown below.
 
 We now have a well-formed empty project.  We now need to acquire and __configure a database__, set up SQLAlchemy ORM __`models.py`__, and define our pages with __`views.py`__.
 
