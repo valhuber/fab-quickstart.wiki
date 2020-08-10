@@ -86,7 +86,7 @@ Get a [Saved API Key](https://test.pypi.org/manage/account/#api-tokens)
 python3 setup.py sdist bdist_wheel  # verify this produces the dist folder
 python3 -m twine upload --repository testpypi dist/*  # upload to test Pypi
 ```
-User is `__token__`, pwd is <Saved API Key>.
+User is `__token__`, pwd is **Saved API Key** (from above).
 
 This should upload to the [Pypi site](https://test.pypi.org/project/FAB-Quickstart/)
 
