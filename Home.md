@@ -120,7 +120,7 @@ to create the `views.py` file from the `models.py` file:
 pip install -i https://test.pypi.org/simple/ FAB-Quickstart
 fab-quickstart
 ```
-Copy the console output to your `views.py` file.
+Copy the console output to your `app/views.py` file.
 
 ### 6 - Create Admin
 The FAB system can create tables in your database for authenticating and authorizing users (tables such as `ab_user`, `ab_user_role`, etc).  You create these as follows:
