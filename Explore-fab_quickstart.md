@@ -4,7 +4,7 @@ The `faq_quickstart` project contains 2 main folders ([see the wiki for a screen
 1. `nw`: is a fab project for a sqlite version northwind (nw), for illustration and testing.
 It was built using the [QuickStart procedure](https://github.com/valhuber/fab-quickstart/wiki).
 1. `fab_quickstart` code; 2 main files, both of which are executable as described below.
-   1. The main code is `fab_quickstart/fab_quickstart_base.py`.
+   1. The main code is `fab_quickstart/base.py`.
    1. CLI code is `fab_quickstart/cli.py`
 
 
@@ -43,7 +43,7 @@ Note: Windows Powershell requires privileges as described [here](https://docs.mi
 Then, in VSCode, select Launch Config: `Python: Run Current File`,
 and run any of:
 * `fab_quickstart/cli.py`, or
-* `fab_quickstart/fab_quickstart.py`
+* `fab_quickstart/base.py`
 
 Or, in a terminal window:
 ```
