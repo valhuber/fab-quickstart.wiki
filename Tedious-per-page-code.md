@@ -38,3 +38,5 @@ appbuilder.add_view(
 There are solutions for both:
 * You can build `models.py` with tools like [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw).
 * You can build `views.py` with the FAB Quickstart Utility
+
+The FAB Quick Start Guide shows [how](https://github.com/valhuber/fab-quickstart/wiki#4---create-modelspy).
