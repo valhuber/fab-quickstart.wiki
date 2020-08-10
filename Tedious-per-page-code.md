@@ -34,9 +34,6 @@ appbuilder.add_view(
       OrderModelView, "Order List", icon="fa-folder-open-o", category="Menu")
 ```
 
-The following sections show how to __use generators to avoid the tedious hand creation__ of the `views.py` and the `models.py` files.
-
-
 ## Solution: Generators
 There are solutions for both:
 * You can build `models.py` with tools like [sqlacodegen](https://www.google.com/url?q=https%3A%2F%2Fpypi.org%2Fproject%2Fsqlacodegen%2F&sa=D&sntz=1&usg=AFQjCNHZ3ERjfnSO8MA8V20gzLjfeBaIxw).
