@@ -120,5 +120,5 @@ You've now created a app with a dozen pages or so; run it like this:
 ***
 
 ## Explore Samples
-FAB contains a number of samples you can explore.  Set it up like [this](https://github.com/valhuber/fab-quickstart/wiki/Explore-FAB-Samples).
+FAB contains a number of samples you can explore.  [Here are setup instructions](https://github.com/valhuber/fab-quickstart/wiki/Explore-FAB-Samples).
 
