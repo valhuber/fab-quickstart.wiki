@@ -94,6 +94,7 @@ To **re-upload:**
 1. Delete the `dist` folder (and `build`, and `.egg`)
 2. Alter the version number in `__init__`
 ```
+python3 -m pip install --user --upgrade twine
 python3 -m twine upload  --skip-existing --repository testpypi dist/*
 ```
 
