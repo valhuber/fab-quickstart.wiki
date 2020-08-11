@@ -47,8 +47,8 @@ and run any of:
 
 Or, in a terminal window:
 ```
-cd nw-app/app
-python ../../fab_quickstart/cli.py
+cd nw-app
+python ../fab_quickstart/cli.py
 ```
 
 Copy the console output over the `nw-app/app/views.py` file.
