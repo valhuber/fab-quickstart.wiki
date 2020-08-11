@@ -119,7 +119,7 @@ sqlite3 Northwind_small.sqlite  # mac only
 ### 7 - Run `nw' App
 You've now created a app with a dozen pages or so; run it like this:
 ```
-(venv)$ cd nw
+(venv)$ # still cd'd to nw-app
 (venv)$ export FLASK_APP=app
 (venv)$ flask run
 ```
