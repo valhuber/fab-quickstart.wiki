@@ -104,10 +104,16 @@ Email [admin@fab.org]:
 Password:
 Repeat for confirmation:
 ```
-This creates your database and tables. You can verify it like this (mac/unix only):
+Ignore the error "user already exists", since the admin data was pre-loaded.
+
+You can verify your data and admin data like this (mac/unix only):
 ```
 sqlite3 Northwind_small.sqlite  # mac only
+> .tables
+> .schema Order
 > select * from ab_user;
+> select * from Territory;
+> .quit
 ```
 
 ### 7 - Run `nw' App
