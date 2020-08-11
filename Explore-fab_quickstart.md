@@ -101,5 +101,17 @@ python3 -m twine upload  --skip-existing --repository testpypi dist/*
 To install (beware - may require 15 mins until new version is active.  You may want to `pip uninstall fab-quickstart` before the upload to be sure you have the latest.)
 ```
 pip install -i https://test.pypi.org/simple/ FAB-Quickstart
+cd nw-app  # as appropriate
+val@valMbp nw-app % fab-quickstart --help
 ```
 
+Currently failing:
+```
+Traceback (most recent call last):
+  File "/Users/val/.pyenv/versions/3.8.3/bin/fab-quickstart", line 6, in <module>
+    from fab_quickstart.cli import start
+  File "/Users/val/.pyenv/versions/3.8.3/lib/python3.8/site-packages/fab_quickstart/cli.py", line 2, in <module>
+    from base import FabQuickStart
+ModuleNotFoundError: No module named 'base'
+val@valMbp nw-app % 
+```
