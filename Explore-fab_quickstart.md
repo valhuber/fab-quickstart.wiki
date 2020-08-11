@@ -47,7 +47,7 @@ and run any of:
 
 Or, in a terminal window:
 ```
-cd nw
+cd nw-app/app
 python ../fab_quickstart/cli.py
 ```
 
